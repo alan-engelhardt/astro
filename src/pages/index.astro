@@ -2,9 +2,74 @@
 import Layout from "../layouts/Layout.astro";
 import Hero from "../components/Hero.astro";
 import Section from "../components/Section.astro";
+import Card from "../components/Card.astro";
 ---
 
 <Layout>
-  <Hero title="Dit højskoleophold starter her" , subtitle="Eventyrlige højskoleophold i udlandet for unge." , bgimage="hero.jpg" />
-  <Section title="Oplevelser for livet" subtitle="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo velit quo placeat, officia iste" color="white" bgcolor="cornflowerblue" />
+  <Hero
+    title="Dit højskoleophold starter her"
+    subtitle="Eventyrlige højskoleophold i udlandet for unge."
+    bgimage="hero.jpg"
+  />
+  <Section
+    title="Vælg dit eventyr"
+    subtitle="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo velit quo placeat, officia iste"
+    color="black"
+    bgcolor="white"
+  >
+    <section id="eventyr">
+      <div>
+        <Card
+          title="Maldiverne"
+          subtitle="En paradisisk ø i det indiske ocean"
+          bgimage="../images/mal.jpeg"
+        />
+        <Card
+          title="Brasilien"
+          subtitle="En paradisisk ø i det indiske ocean"
+          bgimage="../images/mal.jpeg"
+        />
+        <Card
+          title="Australien"
+          subtitle="En paradisisk ø i det indiske ocean"
+          bgimage="../images/mal.jpeg"
+        />
+      </div>
+      <div>
+        <Card
+          title="Hawaii"
+          subtitle="En paradisisk ø i det indiske ocean"
+          bgimage="../images/mal.jpeg"
+        />
+        <Card
+          title="Bali"
+          subtitle="En paradisisk ø i det indiske ocean"
+          bgimage="../images/mal.jpeg"
+        />
+      </div>
+    </section>
+  </Section>
+  <Section
+    title="Oplevelser for livet"
+    subtitle="Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo velit quo placeat, officia iste"
+    color="white"
+    bgcolor="cornflowerblue"
+    height="70vh"
+  />
 </Layout>
+
+<style>
+  #eventyr {
+    height: 37%;
+    padding: 3rem;
+  }
+  #eventyr > div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    height: 100%;
+  }
+  #eventyr > div:nth-child(2) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+</style>

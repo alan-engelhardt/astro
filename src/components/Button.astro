@@ -1,0 +1,26 @@
+---
+const { name, variant } = Astro.props;
+---
+
+<button class={variant}>{name}</button>
+
+<style>
+  button {
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: orange;
+    color: white;
+    z-index: 10;
+    position: relative;
+  }
+
+  .primary {
+    padding: 1rem 2rem;
+    font-size: 1.5rem;
+  }
+  .secondary {
+    padding: 0.5rem;
+    width: 5rem;
+  }
+</style>

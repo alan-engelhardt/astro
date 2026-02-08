@@ -1,15 +1,17 @@
 ---
-const { title, subtitle, color, bgcolor } = Astro.props;
+const { title, subtitle, color, bgcolor, height } = Astro.props;
 ---
 
-<article style=`background-color: ${bgcolor}; color: ${color}`>
+<section
+  style=`background-color: ${bgcolor}; color: ${color}; height: ${height};`
+>
   <h2>{title}</h2>
   <h3>{subtitle}</h3>
-</article>
+  <slot />
+</section>
 
 <style>
-  article {
-    height: calc(70vh);
+  section {
     padding-top: 4rem;
     text-align: center;
     color: white;
