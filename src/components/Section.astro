@@ -1,8 +1,8 @@
 ---
-const { title, subtitle, bgcolor } = Astro.props;
+const { title, subtitle, color, bgcolor } = Astro.props;
 ---
 
-<article style=`background-color: ${bgcolor};` `>
+<article style=`background-color: ${bgcolor}; color: ${color}`>
     <h2>{title}</h2>
     <h3>{subtitle}</h3>
 </article>
@@ -10,5 +10,6 @@ const { title, subtitle, bgcolor } = Astro.props;
 <style>
     article {
         text-align: center;
+        height: 80vh;
     }
 </style>
