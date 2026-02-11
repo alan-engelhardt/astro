@@ -3,7 +3,7 @@ const { title, subtitle, bgimage } = Astro.props;
 import Button from "./Button.astro";
 ---
 
-<article style=`background-image: url(${bgimage});`>
+<article style=`background-image: url(../images/${bgimage});`>
   <Button variant="secondary" name="90 dage" />
   <div>
     <h3>{title}</h3>
