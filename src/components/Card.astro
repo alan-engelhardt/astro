@@ -1,9 +1,11 @@
 ---
-const { title, subtitle, bgimage } = Astro.props;
+const { title, subtitle, bgimage, span } = Astro.props;
 import Button from "./Button.astro";
 ---
 
-<article style=`background-image: url(../images/${bgimage});`>
+<article
+  style=`background-image: url(../images/${bgimage}); grid-column: span ${span};`
+>
   <Button variant="secondary" name="90 dage" />
   <div>
     <h3>{title}</h3>

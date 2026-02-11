@@ -18,35 +18,36 @@ import Card from "../components/Card.astro";
     bgcolor="white"
   >
     <section id="eventyr">
-      <div>
-        <Card
-          title="Maldiverne"
-          subtitle="En paradisisk ø i det indiske ocean"
-          bgimage="mal.jpeg"
-        />
-        <Card
-          title="Brasilien"
-          subtitle="En paradisisk ø i det indiske ocean"
-          bgimage="bras.jpeg"
-        />
-        <Card
-          title="Australien"
-          subtitle="En paradisisk ø i det indiske ocean"
-          bgimage="aus.jpeg"
-        />
-      </div>
-      <div>
-        <Card
-          title="Hawaii"
-          subtitle="En paradisisk ø i det indiske ocean"
-          bgimage="haw.jpg"
-        />
-        <Card
-          title="Bali"
-          subtitle="En paradisisk ø i det indiske ocean"
-          bgimage="bali.jpg"
-        />
-      </div>
+      <Card
+        title="Maldiverne"
+        subtitle="En paradisisk ø i det indiske ocean"
+        bgimage="mal.jpeg"
+        span="2"
+      />
+      <Card
+        title="Brasilien"
+        subtitle="En paradisisk ø i det indiske ocean"
+        bgimage="bras.jpeg"
+        span="2"
+      />
+      <Card
+        title="Australien"
+        subtitle="En paradisisk ø i det indiske ocean"
+        bgimage="aus.jpeg"
+        span="2"
+      />
+      <Card
+        title="Hawaii"
+        subtitle="En paradisisk ø i det indiske ocean"
+        bgimage="haw.jpg"
+        span="3"
+      />
+      <Card
+        title="Bali"
+        subtitle="En paradisisk ø i det indiske ocean"
+        bgimage="bali.jpg"
+        span="3"
+      />
     </section>
   </Section>
   <Section
@@ -61,14 +62,11 @@ import Card from "../components/Card.astro";
 <style>
   #eventyr {
     padding: 3rem;
-  }
-  #eventyr > div {
+    max-width: 1200px;
+    margin: auto;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    /* grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); */
+    grid-template-columns: repeat(6, 1fr);
     gap: 1rem;
-    margin-bottom: 1rem;
-  }
-  #eventyr > div:nth-child(2) {
-    grid-template-columns: repeat(2, 1fr);
   }
 </style>
