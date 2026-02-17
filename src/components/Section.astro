@@ -1,0 +1,22 @@
+---
+const { title, subtitle, color, bgcolor } = Astro.props;
+---
+
+<article style=`background-color: ${bgcolor}; color: ${color}`>
+  <h2>{title}</h2>
+  <h3>{subtitle}</h3>
+</article>
+
+<style>
+  article {
+    height: calc(70vh);
+    padding-top: 4rem;
+    text-align: center;
+    color: white;
+  }
+  h2 {
+    font-size: 3rem;
+    width: 50%;
+    margin: auto;
+  }
+</style>

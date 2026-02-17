@@ -4,8 +4,6 @@
 npm create astro@latest -- --template basics
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
-
 ## 🚀 Project Structure
 
 Inside of your Astro project, you'll see the following folders and files:
@@ -14,11 +12,17 @@ Inside of your Astro project, you'll see the following folders and files:
 /
 ├── public/
 │   └── favicon.svg
+│   └── images
+        └──
 ├── src
 │   ├── assets
 │   │   └── astro.svg
 │   ├── components
-│   │   └── Welcome.astro
+│   │   └── Header.astro
+│   │   └── Nav.astro
+│   │   └── Hero.astro
+│   │   └── Section.astro
+│   │   └── Footer.astro
 │   ├── layouts
 │   │   └── Layout.astro
 │   └── pages
